@@ -1,35 +1,396 @@
-h1{
-    color:rgb(35, 89, 206) ;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: #272626;
+    background-color: #ffffff; 
+    line-height: 1.3;
+}
+
+p, label, select, option, textarea {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    letter-spacing: 0px;
+}
+
+header {
+    background-color: #c8102e;
+    border-bottom: 4px solid #990c22; 
+    padding: 16px 32px;
+}
+
+.header-container {
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+
+main {
+   align-items: center;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    text-transform: uppercase;
+    color: #252222;
+    font-weight: 900;
+}
+
+h2 {
+    font-size: 28px;
+    border-left: 6px solid #d20a0a;
+    padding-left: 15px;
+    margin-bottom: 25px;
+}
+
+footer {
+    background-color: #050505;
+    color: #666666;
     text-align: center;
-}
-h2{
-    color :rgb(245, 130, 36) ;
-    text-align: center;
-}
-h3{
-    color :rgb(176, 23, 236)
-}
-a{
-    color :rgb(3, 175, 255)
-}
-a:hover{
-    color :brown;
-}
-td[rowspan="10"]{
-    text-align: center;
-    font-weight: bold;
-    background-color: rgb(96, 210, 255);
-}
-th {
-    background-color: #003366;
-    color: #ffffff;
-    font-weight: 600;
+    padding: 25px;
+    margin-top: 60px;
+    font-size: 13px;
+    border-top: 1px solid #222222;
     text-transform: uppercase;
 }
-.image{
-    display:block;
-    margin-left: auto;
-    margin-right: auto;
-    width: 50%;
-    border : 5px solid black;
+
+
+.form-container {
+    background: #111111;
+    padding: 40px;
+    border-radius: 4px;
+    max-width: 700px;
+    margin: 0 auto;
+    border: 2px solid #222222;
+    border-top: 6px solid #990c22;
 }
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #cccccc;
+    font-size: 0.9rem;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="date"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #1a1a1a;
+    border: 1px solid #333333;
+    border-radius: 2px;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: #d20a0a;
+}
+
+.radio-group, .checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    padding-top: 5px;
+    color: #ffffff;
+}
+
+.radio-group label, .checkbox-group label {
+    text-transform: none;
+    font-weight: normal;
+}
+
+.btn-container {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+button {
+    font-family: 'Impact', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 2px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button[type="submit"] {
+    background-color: #d20a0a;
+    color: white;
+    width: 70%;
+}
+
+button[type="submit"]:hover {
+    background-color: #990c22;
+}
+
+button[type="reset"] {
+    background-color: #333333;
+    color: #ffffff;
+    width: 30%;
+}
+
+button[type="reset"]:hover {
+    background-color: #444444;
+}
+
+
+
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+nav ul li a {
+    color: #242424;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 10px 18px;
+    border-radius: 2px;
+    transition: all 0.2s ease-in-out;
+    text-decoration: underline;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    background-color: #990c22;
+    color: #dfdada;
+    border-radius: 20px;
+}
+
+
+.faculty-card {
+    text-align: center;
+    display : inline-block;
+    height: 200px;
+    width: 250px;
+}
+img[alt="Faculty member photo"] {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+}
+img[alt="student photo"] {
+    height: 10px;
+    width: 10px;
+}
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 60px;
+    font-family: 'Impact', sans-serif;
+    font-weight: bold;
+    text-decoration: underline;
+    display : inline-block;
+}
+.heading {
+    margin-bottom: 40px;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr  1fr 1fr;
+    gap: 15px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    height: 240px;
+    border: 3px solid #222222;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(30%);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.03);
+    filter: grayscale(0%);
+}
+
+.gallery-item:hover {
+    border-color: #990c22;
+}
+
+.student-card {
+    text-align: center;
+    display : inline-block;
+    height: 200px;
+    width: 250px;
+}
+
+.student-card img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+}
+
+.wellcome-section h2,p{
+    margin-bottom: 80px;
+}
+
+.student-login {
+    background-color:#990c22;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    position: absolute;
+    right: 30px;
+    top: 30px;
+    border-radius: 75px;
+}
+
+
+.login-details{
+   padding : 30px ;
+   border : 1px solid black;
+}
+
+#login-button{
+    padding : 30 px ;
+    margin-left : 300px ;
+    align-items: center;
+    width : 50% ;
+    margin-top: 50px;
+}
+
+.login-details{
+        display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #000000;
+    font-size: 24px ;
+}
+
+#username{
+    gap: 20px;
+    align-items: center;
+    padding-top: 5px;
+    color: #000000;
+}
+
+#password{
+    gap: 20px;
+    align-items: center;
+    padding-top: 5px;
+    color: #000000;
+}
+
+
+
+.logo-img {
+  height: 100px;   
+  width: auto;            
+  display: inline-block;  
+  margin-right: 20px; 
+  transition: transform 0.3s ease;
+  border-radius: 50%;
+}
+
+.logo-img:hover {
+  transform: scale(1.05);  
+  cursor: pointer;
+}
+
+.login-details{
+    outline: none;
+    align-items: center;
+}
+
+
+.login-details input[type="text"], .login-details input[type="password"] {
+    width: 40%;
+    padding: 12px;
+    border: 1px solid #333333;
+    border-radius: 2px;
+    color: #ffffff;
+    font-size: 16px;
+}
+.new-login {
+    font-size: large;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+.student-detail{
+    margin-top: 0px;
+    margin-bottom: 8px;
+    color: #000000;
+    font-size: 26px ;
+    margin-left: 20px;
+}
+
+.dashboard-intro{
+    font-size: 42px;
+    margin-left: 20px;
+    margin-top: 20px;
+    text-decoration: underline;
+ 
+}
+
+.student-links{
+    margin-left: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-top: 2px solid #d20a0a;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+    font-size: 24px;
+}
+
+.profile-logo {
+    display: inline-block;
+    margin-right: 20px;
+    transition: transform 0.3s ease;
+    position: absolute;
+    right: 30px;
+    top: 30px;
+}
+
+.profile-logo:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
