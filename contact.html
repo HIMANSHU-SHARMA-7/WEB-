@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase | Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-main container"><a class="brand" href="index.html"><span class="brand-mark">S</span>
+                ShopEase</a><label class="search-box"><input id="globalSearch" type="search"
+                    placeholder="Search for products..."><span>⌕</span></label>
+            <div class="header-actions"><a class="icon-link" href="products.html">♡</a><a class="icon-link cart-link"
+                    href="products.html#cart">🛒 <span class="cart-count">0</span></a><button class="theme-toggle"
+                    type="button" aria-label="Toggle dark mode">◐</button><button class="menu-toggle" type="button"
+                    aria-label="Open menu">☰</button></div>
+        </div>
+        <nav class="main-nav container"><a href="index.html">Home</a><a href="products.html">Products</a><a
+                href="products.html#categories">Categories</a><a href="about.html">About Us</a><a class="active"
+                href="contact.html">Contact Us</a></nav>
+    </header>
+    <main class="container page-main">
+        <div class="breadcrumbs"><a href="index.html">Home</a> / Contact Us</div>
+        <div class="contact-intro"><span class="eyebrow">WE'RE HAPPY TO HELP</span>
+            <h1>Get in Touch</h1>
+            <p>Have a question about a product or your order? Send us a message.</p>
+        </div>
+        <div class="contact-layout">
+            <section class="contact-form-card">
+                <h2>Send us a message</h2>
+                <form id="contactForm" novalidate>
+                    <div class="form-row"><label>Full Name<input name="name" type="text" placeholder="Enter your name"
+                                required minlength="2"></label><label>Email Address<input name="email" type="email"
+                                placeholder="Enter your email" required></label></div>
+                    <div class="form-row"><label>Phone Number<input name="phone" type="tel"
+                                placeholder="Enter your phone number"
+                                pattern="[0-9+\-\s()]{7,18}"></label><label>Subject<input name="subject" type="text"
+                                placeholder="What is this about?" required></label></div><label>Message<textarea
+                            name="message" rows="5" placeholder="Write your message here..." required
+                            minlength="10"></textarea></label>
+                    <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+                    <div class="form-actions"><button class="btn" type="submit">Submit Message →</button><button
+                            class="btn btn-secondary" type="reset">Reset</button></div>
+                </form>
+            </section>
+            <aside class="contact-info">
+                <h2>Contact Information</h2>
+                <p class="muted">Reach out through any of these channels.</p>
+                <div class="contact-detail"><span>⌖</span>
+                    <div><strong>Address</strong>
+                        <p>125 Shopping Street,<br>New Delhi, India — 110001</p>
+                    </div>
+                </div>
+                <div class="contact-detail"><span>✉</span>
+                    <div><strong>Email</strong>
+                        <p>support@shopease.example</p>
+                    </div>
+                </div>
+                <div class="contact-detail"><span>☎</span>
+                    <div><strong>Phone</strong>
+                        <p>+91 98765 43210</p>
+                    </div>
+                </div>
+                <div class="contact-detail"><span>◷</span>
+                    <div><strong>Support Hours</strong>
+                        <p>Monday – Saturday<br>9:00 AM – 6:00 PM</p>
+                    </div>
+                </div>
+                <div class="map-placeholder"><span>📍</span><strong>ShopEase Store</strong><small>Sample location for
+                        project demo</small></div>
+            </aside>
+        </div>
+    </main>
+    <div data-site-footer></div>
+</body>
+
+</html>
