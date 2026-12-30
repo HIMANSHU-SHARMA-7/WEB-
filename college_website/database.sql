@@ -1,4 +1,4 @@
--- Import once (phpMyAdmin > Import, or: mysql -u root -p < database.sql)
+
 CREATE DATABASE IF NOT EXISTS gcet_college CHARACTER SET utf8mb4;
 USE gcet_college;
 
