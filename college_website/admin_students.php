@@ -47,8 +47,8 @@ page_top("Student Accounts", ADMIN_LINKS);
     <button class="submit-btn">Create Account</button>
 </form>
 
-<h3>सभी students</h3>
-<table class="result-table"><tr><th>Roll</th><th>Name</th><th>Branch</th><th>Sem</th><th>नया temporary password</th></tr>
+<h3>all students</h3>
+<table class="result-table"><tr><th>Roll</th><th>Name</th><th>Branch</th><th>Sem</th><th>temporary password</th></tr>
 <?php foreach (query("SELECT * FROM students ORDER BY roll_no") as $s): ?>
 <tr><td><?php echo e($s['roll_no']); ?></td><td><?php echo e($s['name']); ?></td><td><?php echo e($s['branch']); ?></td><td><?php echo (int)$s['semester']; ?></td>
 <td><form method="POST" action="admin_students.php"><?php echo csrf_field(); ?><input type="hidden" name="action" value="reset"><input type="hidden" name="roll" value="<?php echo e($s['roll_no']); ?>">
